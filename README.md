@@ -30,7 +30,7 @@
 | 原始目录 | `Python/24BrowserHistoryAnalysis` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonBrowserHistoryAnalysis`](https://github.com/YuZhangWang/PythonBrowserHistoryAnalysis) |
-| 配套博客 | [浏览器历史记录分析](https://yuzhang.wang/project-python-browser-history-analysis/) |
+| 配套博客 | [浏览器历史记录分析](https://yuzhang.wang/292-python-browser-history-analysis/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ if __name__ == "__main__":
 
 ## 相关文章
 
-- 博客文章：[浏览器历史记录分析](https://yuzhang.wang/project-python-browser-history-analysis/)
+- 博客文章：[浏览器历史记录分析](https://yuzhang.wang/292-python-browser-history-analysis/)
 - GitHub 仓库：[PythonBrowserHistoryAnalysis](https://github.com/YuZhangWang/PythonBrowserHistoryAnalysis)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
